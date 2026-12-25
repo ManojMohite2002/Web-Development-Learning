@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Weather atlas · Manoj Mohite</title>
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<main>
+  <header><a href="../../">MM / FRONTEND</a><span>WEB LABS</span></header>
+  <h1>Weather atlas</h1>
+  <p>Sample forecast · Fictional data for practice</p>
+  <div class="controls"><label>City <select id="city" disabled></select></label>
+    <label>Units <select id="unit"><option>°C</option><option>°F</option></select></label></div>
+  <section id="forecast" aria-live="polite">Loading forecast…</section>
+  <button id="retry" hidden>Retry</button>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

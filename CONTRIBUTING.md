@@ -1,0 +1,1 @@
+Use the [lesson template](templates/topic.md), link a runnable example and update the [roadmap](ROADMAP.md). Keep sample data fictional. Add tests for new behavior and run the [verification commands](README.md) before submitting changes.
