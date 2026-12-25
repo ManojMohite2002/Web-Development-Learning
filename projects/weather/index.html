@@ -10,11 +10,14 @@
 <main>
   <header><a href="../../">MM / FRONTEND</a><span>WEB LABS</span></header>
   <h1>Weather atlas</h1>
-  <p>Sample forecast · Fictional data for practice</p>
+  <p>Five days · Sample data until you request live highs</p>
   <div class="controls"><label>City <select id="city" disabled></select></label>
     <label>Units <select id="unit"><option>°C</option><option>°F</option></select></label></div>
   <section id="forecast" aria-live="polite">Loading forecast…</section>
   <button id="retry" hidden>Retry</button>
+<button id="live">Load live highs from Open-Meteo</button>
+<p id="source" role="status">Sample mode. Live mode sends the selected city's coordinates to Open-Meteo.</p>
+<a href="https://open-meteo.com/">Weather data by Open-Meteo</a>
 </main>
 <script src="app.js"></script>
 </body>

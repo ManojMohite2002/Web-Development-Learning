@@ -30,9 +30,24 @@ test('Add, filter, reload and remove', async ({page}) => {
 
 test('Phone layout fits', async ({page}) => {
   await page.setViewportSize({width:360,height:780});
-  for (const path of ['/','/projects/weather/','/projects/expenses/']) {
+  for (const path of ['/','/projects/weather/','/projects/expenses/','/projects/business/','/projects/travel/','/projects/portfolio/']) {
     await page.goto(path);
     await expect(page.locator('main')).toBeVisible();
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(360);
   }
+});
+
+test('New labs and live response', async ({page}) => {
+  await page.goto('/projects/business/');
+  await page.getByText('Get quote').click();
+  await expect(page.getByRole('status')).toContainText('1000');
+  await page.goto('/projects/travel/');
+  await expect(page.locator('article')).toHaveCount(2);
+  await page.goto('/projects/portfolio/#backend');
+  await expect(page.getByText('Spring Framework')).toBeVisible();
+  await page.route('https://api.open-meteo.com/**',r => r.fulfill({json:{daily:{temperature_2m_max:[21,22,23,24,25]}}}));
+  await page.goto('/projects/weather/');
+  await expect(page.getByText(/Pune ·/)).toBeVisible();
+  await page.locator('#live').click();
+  await expect(page.locator('#source')).toContainText('Live forecast');
 });

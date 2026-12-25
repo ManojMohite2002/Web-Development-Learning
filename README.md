@@ -2,7 +2,13 @@
 
 <div align="center">
 
-**8 lessons** &nbsp; / &nbsp; **2 interactive projects** &nbsp; / &nbsp; **14 unit tests** &nbsp; / &nbsp; **4 browser tests**
+[![Checks](https://github.com/ManojMohite2002/Web-Development-Learning/actions/workflows/web.yml/badge.svg)](https://github.com/ManojMohite2002/Web-Development-Learning/actions/workflows/web.yml) &nbsp; **HTML / CSS / React** &nbsp; · &nbsp; [**Explore the expanded guide →**](GUIDE.md)
+
+</div>
+
+<div align="center">
+
+**14 lessons** &nbsp; / &nbsp; **5 interactive projects** &nbsp; / &nbsp; **14 unit tests** &nbsp; / &nbsp; **5 browser tests**
 
 [Roadmap](ROADMAP.md) · [Exercises](exercises/README.md) · [Reference](resources/README.md) · [Add a lesson](CONTRIBUTING.md)
 
@@ -17,14 +23,16 @@ npm ci
 npm start
 ```
 
-Open [localhost:4173](http://127.0.0.1:4173/). Stop with Ctrl+C and restart after editing source files. Both demos work without external accounts or API keys.
+Open [localhost:4173](http://127.0.0.1:4173/). Stop with Ctrl+C and restart after editing source files. All demos start without external accounts or API keys.
 
 | Project | Start here | What to watch |
 | --- | --- | --- |
 | [Weather atlas](projects/weather/README.md) · JavaScript | Choose Mumbai and switch to Fahrenheit | Five bars redraw from local sample data |
 | [Expense ledger](projects/expenses/README.md) · React | Add a purchase, filter and reload | Saved rows return while the filter resets |
 
-These new exercises revisit my [weather app](https://github.com/ManojMohite2002/Weather-Prediction-App) and [expense tracker](https://github.com/ManojMohite2002/expense_tracker).
+These new exercises revisit my weather app and expense tracker.
+
+[Explore the workshop page, trip planner, portfolio and six additional lessons](GUIDE.md)
 
 ## Learning path
 
@@ -51,3 +59,13 @@ npm run test:browser
 ```
 
 [Unit tests](tests/unit.test.js) · [Browser scenarios](tests/browser.spec.js)
+
+## Learning library
+
+[Java Learning](https://github.com/ManojMohite2002/Java-Learning) · [Spring Framework Learning](https://github.com/ManojMohite2002/Spring-Framework-Learning) · [JavaScript Mini Projects](https://github.com/ManojMohite2002/JavaScript-Mini-Projects) · [SQL Learning](https://github.com/ManojMohite2002/SQL-Learning) · [Computer Science Fundamentals](https://github.com/ManojMohite2002/Computer-Science-Fundamentals)
+
+[Manoj Mohite](https://github.com/ManojMohite2002) · [NetSuite field notes](https://github.com/ManojMohite2002/NetSuite-Learning)
+
+### Credits and reuse
+
+This collection contains AI-assisted teaching examples and exercises revisiting earlier personal projects. It uses fictional scenarios. The [MIT License](LICENSE-CODE.txt) applies to original source code, tests and scripts only. Standalone lessons, prose, datasets and artwork are excluded. Dependencies retain their own licenses.

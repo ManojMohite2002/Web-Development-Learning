@@ -10,7 +10,5 @@
 - [x] [State and derived totals](modules/06-react/README.md)
 - [x] [Local persistence](modules/07-storage/README.md)
 - [x] [Browser checks](modules/08-testing/README.md)
-- [ ] Bootstrap layout comparison
-- [ ] React routing and deep links
-- [ ] Performance profiling
-- [ ] Deployment and caching
+
+[Additional lessons and projects](GUIDE.md) · Bootstrap and React context are conceptual examples. The portfolio uses native hash navigation.
