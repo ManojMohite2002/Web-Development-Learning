@@ -2,7 +2,7 @@ import { build } from 'esbuild';
 import { cp, mkdir } from 'node:fs/promises';
 
 await mkdir('dist', {recursive:true});
-for (const file of ['projects/business/index.html','index.html','style.css','projects/weather/index.html',
+for (const file of ['projects/travel/index.html','projects/portfolio/index.html','projects/business/index.html','index.html','style.css','projects/weather/index.html',
   'projects/weather/cities.json','projects/expenses/index.html']) {
   await cp(file, 'dist/' + file);
 }
